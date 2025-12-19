@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdqn_network.a  CMakeFiles/dqn_network.dir/src/dqn_network.cu.o
+/usr/bin/ranlib libdqn_network.a

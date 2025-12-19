@@ -1,0 +1,2 @@
+episode,steps,total_reward,avg_reward,avg_distance,epsilon,collisions
+1,19,-52,-52,889.105,0.995,0

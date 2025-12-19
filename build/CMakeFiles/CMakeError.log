@@ -1,0 +1,58 @@
+Performing C++ SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_f441a/fast && /usr/bin/make -f CMakeFiles/cmTC_f441a.dir/build.make CMakeFiles/cmTC_f441a.dir/build
+make[1]: Entering directory '/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_f441a.dir/src.cxx.o
+/usr/bin/c++    -O3 -Wall -DCMAKE_HAVE_LIBC_PTHREAD   -std=gnu++17 -o CMakeFiles/cmTC_f441a.dir/src.cxx.o -c "/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/CMakeTmp/src.cxx"
+Linking CXX executable cmTC_f441a
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f441a.dir/link.txt --verbose=1
+/usr/bin/c++   -O3 -Wall -DCMAKE_HAVE_LIBC_PTHREAD    CMakeFiles/cmTC_f441a.dir/src.cxx.o  -o cmTC_f441a 
+/usr/bin/ld: CMakeFiles/cmTC_f441a.dir/src.cxx.o: in function `main':
+src.cxx:(.text.startup+0x30): undefined reference to `pthread_create'
+/usr/bin/ld: src.cxx:(.text.startup+0x38): undefined reference to `pthread_detach'
+/usr/bin/ld: src.cxx:(.text.startup+0x44): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_f441a.dir/build.make:87: cmTC_f441a] Error 1
+make[1]: Leaving directory '/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_f441a/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_879db/fast && /usr/bin/make -f CMakeFiles/cmTC_879db.dir/build.make CMakeFiles/cmTC_879db.dir/build
+make[1]: Entering directory '/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_879db.dir/CheckFunctionExists.cxx.o
+/usr/bin/c++    -O3 -Wall -DCHECK_FUNCTION_EXISTS=pthread_create   -std=gnu++17 -o CMakeFiles/cmTC_879db.dir/CheckFunctionExists.cxx.o -c "/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/CheckLibraryExists/CheckFunctionExists.cxx"
+Linking CXX executable cmTC_879db
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_879db.dir/link.txt --verbose=1
+/usr/bin/c++   -O3 -Wall -DCHECK_FUNCTION_EXISTS=pthread_create    CMakeFiles/cmTC_879db.dir/CheckFunctionExists.cxx.o  -o cmTC_879db  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_879db.dir/build.make:87: cmTC_879db] Error 1
+make[1]: Leaving directory '/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_879db/fast] Error 2
+
+
+

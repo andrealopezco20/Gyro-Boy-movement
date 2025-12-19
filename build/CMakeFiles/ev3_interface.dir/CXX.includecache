@@ -1,0 +1,32 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/src/ev3_interface.cpp
+ev3_interface.hpp
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/src/ev3_interface.hpp
+iostream
+-
+sstream
+-
+cstdlib
+-
+cstring
+-
+chrono
+-
+stdexcept
+-
+
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/src/ev3_interface.hpp
+string
+-
+vector
+-
+memory
+-
+

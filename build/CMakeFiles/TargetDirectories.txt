@@ -1,0 +1,12 @@
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/rebuild_cache.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/edit_cache.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/dqn_network.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/ev3_interface.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/train_navigator.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/test_wheel_movement.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/verify_sensors.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/train_gyroboy.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/test_individual_devices.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/test_gyro.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/test_motors.dir
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/build/CMakeFiles/test_ev3_ports.dir

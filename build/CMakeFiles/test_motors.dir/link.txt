@@ -1,0 +1,1 @@
+/usr/bin/c++   -O3 -Wall   CMakeFiles/test_motors.dir/test_motors.cpp.o  -o test_motors  -lstdc++fs -lpthread 

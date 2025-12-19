@@ -1,0 +1,36 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/src/dqn_network.cu
+dqn_network.hpp
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/src/dqn_network.hpp
+cuda_runtime.h
+-
+curand.h
+-
+curand_kernel.h
+-
+cmath
+-
+random
+-
+algorithm
+-
+fstream
+-
+iostream
+-
+
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/src/dqn_network.hpp
+vector
+-
+memory
+-
+cuda_runtime.h
+-
+

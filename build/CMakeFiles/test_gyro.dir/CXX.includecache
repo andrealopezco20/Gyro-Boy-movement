@@ -1,0 +1,24 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/test_gyro.cpp
+iostream
+-
+fstream
+-
+filesystem
+-
+string
+-
+vector
+-
+thread
+-
+chrono
+-
+

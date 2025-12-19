@@ -1,0 +1,1 @@
+/usr/bin/c++   -O3 -Wall   CMakeFiles/test_gyro.dir/test_gyro.cpp.o  -o test_gyro  -lstdc++fs -lpthread 

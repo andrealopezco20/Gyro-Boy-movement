@@ -1,0 +1,32 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../src/ev3_interface.hpp
+string
+-
+vector
+-
+memory
+-
+
+../src/navigation_environment.hpp
+ev3_interface.hpp
+../src/ev3_interface.hpp
+vector
+-
+memory
+-
+
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/verify_sensors.cpp
+navigation_environment.hpp
+/home/unsa02/PROYECTO_ROBOTICA/Gyro Boy/navigation_environment.hpp
+iostream
+-
+unistd.h
+-
+

@@ -1,0 +1,1 @@
+/usr/bin/c++   -O3 -Wall   CMakeFiles/verify_sensors.dir/verify_sensors.cpp.o  -o verify_sensors  libev3_interface.a -lpthread 

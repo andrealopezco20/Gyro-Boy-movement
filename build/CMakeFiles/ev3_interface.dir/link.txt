@@ -1,0 +1,2 @@
+/usr/bin/ar qc libev3_interface.a  CMakeFiles/ev3_interface.dir/src/ev3_interface.cpp.o CMakeFiles/ev3_interface.dir/src/gyro_environment.cpp.o CMakeFiles/ev3_interface.dir/src/navigation_environment.cpp.o
+/usr/bin/ranlib libev3_interface.a
